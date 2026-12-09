@@ -43,6 +43,7 @@ def main():
     if written.endswith(b"\n"):
         print("unexpected trailing newline", file=sys.stderr)
         return 1
+    print(f"wrote {len(ENTRY)} characters to {path}")
     return 0
 
 
